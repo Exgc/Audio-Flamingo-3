@@ -47,7 +47,25 @@ from transformers.modeling_outputs import (
 )
 from transformers.modeling_utils import PreTrainedModel
 from transformers.models.llama.configuration_llama import LlamaConfig
-from transformers.models.llama.modeling_llama import (
+# from transformers.models.llama.modeling_llama import (
+#     LlamaAttention,
+#     LlamaDecoderLayer,
+#     LlamaDynamicNTKScalingRotaryEmbedding,
+#     LlamaFlashAttention2,
+#     LlamaForCausalLM,
+#     LlamaForSequenceClassification,
+#     LlamaLinearScalingRotaryEmbedding,
+#     LlamaMLP,
+#     LlamaModel,
+#     LlamaPreTrainedModel,
+#     LlamaRMSNorm,
+#     LlamaRotaryEmbedding,
+#     LlamaSdpaAttention,
+#     apply_rotary_pos_emb,
+#     repeat_kv,
+#     rotate_half,
+# )
+from ..modeling_llama import (
     LlamaAttention,
     LlamaDecoderLayer,
     LlamaDynamicNTKScalingRotaryEmbedding,
